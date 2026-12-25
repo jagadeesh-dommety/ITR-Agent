@@ -87,7 +87,9 @@ Collect only what is relevant:
 **Foreign-asset evidence, when relevant**
 
 - The exact Schedule FA period from that AY's instructions.
-- Broker/custodian statements, account cash balances, all still-held historical lots, acquisitions, vesting/purchases, disposals, dividends and proceeds.
+- Broker/custodian statements, account cash balances, all still-held historical lots, original acquisition/vest/purchase evidence, disposals, dividends and proceeds.
+- Year-end evidence for pending/unsettled purchases and contributions. Distinguish a transaction/acquisition date from a later broker posting date and document the current-AY treatment.
+- Records needed to bridge whole custodial-account values (A2, including cash/other assets) to underlying security/lot values (A3). Do not force equality or duplicate one custodial broker account as a separate bank account; classify accounts using the exact current-AY tables.
 - Prior FA schedules and the source records needed to establish opening/peak/closing values and continuity.
 
 Do not request identity scans, credentials, OTPs, full account proofs or unrelated documents in chat. Ask for a specific missing statement/period instead of an unfiltered upload.
@@ -426,6 +428,8 @@ Use `templates/validation-log.csv`. Every failed check must have an owner, corre
 5. Recompute all old-to-new income, total income, tax, interest/fees, credits, challans, additional tax and net payable/refund in the current utility.
 6. Match every tax payment to its challan, AY, tax head/minor head, date and portal credit. A bank debit alone does not prove correct tax credit.
 7. Compare official utility output to the actual uploaded/accepted return and retain the accepted copy.
+8. Cross-foot detailed tax and interest components to the final computed totals. A zero balance does not cure a stale or internally inconsistent tax/interest field.
+9. For Schedule FA, reconcile account classification, A2 account balances and A3 lot coverage to source evidence. Explain cash, pending purchases and valuation cutoffs; mark unsupported historical lot allocations unresolved rather than relying on aggregate totals.
 
 ## 8. Independent verifier checklist
 
@@ -440,6 +444,8 @@ The verifier works independently and reports:
 - Whether Form 67, income head, FSI, TR, Part B-TI/TTI and payment schedules tie.
 - Whether each ITR-U eligibility question is resolved and the tax-effect/window/payment calculation is supported.
 - Whether the official utility supports the proposed updated schedules, including any Schedule FA change.
+- Whether A1/A2/A3 classifications avoid duplicate accounts and the A2-to-A3 bridge is supported by statements and transaction evidence.
+- Whether each material historical lot date, unit count and initial value has source support or is explicitly listed as an unresolved estimate.
 - All unresolved source, legal, utility, computation or proceeding issues and their filing impact.
 
 The verifier's result is `Verified` only if all required evidence and legal gates pass. Otherwise return `Not verified` with blockers and corrections. Rerun verification after material changes.

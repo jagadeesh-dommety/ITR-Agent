@@ -12,6 +12,8 @@ This kit contains reusable preparation, foreign-equity research, and independent
 
 The foreign-equity skill deliberately excludes any case-history file. Keep each taxpayer's returns, identifiers, broker statements, worksheets, and case-specific notes outside this reusable kit.
 
+Before committing or publishing changes, inspect staged, unstaged, and untracked files—including generated artifacts and metadata—for taxpayer identifiers, private financial figures, source documents, local paths, or case-specific narratives. Use an independent privacy review for material updates; a clean tracked-file list alone does not establish that the worktree is safe to publish.
+
 ## Use with Copilot CLI
 
 The folder layout follows Copilot CLI conventions. To use the kit in a project, place its `.github/agents` and `.github/skills` directories in the project root's `.github/` directory, then start Copilot CLI from that project. Alternatively, start Copilot CLI from this kit directory.

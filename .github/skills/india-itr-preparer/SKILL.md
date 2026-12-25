@@ -84,6 +84,8 @@ Key control: Schedule FA may use a calendar-year reporting period, while income 
 
 Report foreign income under the correct head and gross amount. Form 67 is a supporting FTC statement, not an income-reporting return; its AY and amounts must agree with the ITR's foreign-income and relief schedules. Confirm whether Form 67 is required, the current deadline, attachment/evidence rules, treaty article/rate, and exchange-rate method from the law and instructions applicable to the AY.
 
+For foreign custodial accounts and equity lots, use source confirmations for historical lot dates/values and distinguish account cash from securities. Do not duplicate a broker account in a separate bank-account table; bridge account-level A2 to security-level A3 with documented cash and timing differences. Verify any separate Form 67 filing through its portal receipt, not from the ITR JSON.
+
 ### Tax, interest, and payment
 
 Calculate total income and tax under the selected regime; apply loss set-off, deductions, rebate, surcharge, cess, relief, TDS/TCS, advance tax, and foreign tax credit in the legally prescribed sequence. Calculate each applicable interest/fee independently and explain its basis. Do not round individual inputs inconsistently; follow the utility/form's rounding instructions and document the chosen method. Compare expected refund or balance with actual challans and portal credit.

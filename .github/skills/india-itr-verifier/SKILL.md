@@ -33,11 +33,15 @@ Read the current AY form, instructions and applicable law. Use official sources;
    - Verify bank/TDS/TCS/advance/self-assessment tax details and challans.
 5. **Foreign income/assets and FTC (if applicable)**
    - Check residence status, disclosure scope, prescribed FA period, all accounts/assets, ownership, acquisitions, sales, peak/closing values, income and proceeds.
+   - Map actual accounts to the current form's bank/custodial tables; do not duplicate one broker custodial account as a separate bank account. Reconcile A2 whole-account values (including cash/other assets) to A3 security lots with a sourced bridge for cash, pending transactions and cutoff/valuation differences.
+   - Verify historical lot dates, units and initial values against acquisition/vest evidence. An aggregate account balance or cost basis is not proof of an individual lot allocation; identify reconstructed values as open evidence items.
    - Reconcile FA's prescribed period against FY income schedules; do not force unlike periods to match.
    - Reconcile foreign gross income to the proper head, FSI, TR and Form 67. Confirm correct AY, timing, evidence, conversion rule, eligible tax, treaty/statutory basis, cap, Indian tax attributable and consistent rounding.
+   - Verify Form 67 filing from its portal copy/acknowledgment and correct AY; an ITR JSON does not prove Form 67 filing.
    - Verify foreign income is not omitted because Form 67 was filed, and is not included twice because FSI repeats it.
 6. **Tax and filing readiness**
    - Recompute tax and interest using the correct AY regime/rates, credits, payment dates and legal sequence.
+   - Cross-foot detailed tax/interest components to their totals in the final utility output; do not treat a zero balance as proof that internally inconsistent component fields are correct.
    - Confirm balance payable/refund and any notice response are supported.
    - Check all required fields/attachments in the notified utility, e-verification and statutory timelines.
    - Do not claim filed, verified or paid without portal evidence.

@@ -22,14 +22,14 @@ Never request PAN/Aadhaar identity scans, login credentials, OTPs, or bank-accou
 | Shares/mutual funds/bonds | Broker capital-gains statement, contract notes/transaction CSV, corporate actions, acquisition cost evidence, AIS and demat statement |
 | Property sale | Sale deed, purchase/improvement costs, transfer expenses, valuation/stamp-duty details, TDS certificate, exemption/reinvestment evidence |
 | Business/profession | Books, P&L, balance sheet, bank statements, invoices, GST returns, depreciation ledger, prior audit report and losses |
-| Foreign salary/equity | Employer statements, payslips/Form 16, vest/release and ESPP purchase ledger, broker statements, dividend and withholding detail, foreign tax certificate, exchange-rate evidence |
+| Foreign salary/equity | Employer statements, payslips/Form 16, original vest/release and ESPP purchase confirmations (including older lots), broker statements, dividend and withholding detail, foreign tax certificate, exchange-rate evidence; include cash and pending/unsettled transactions in year-end account records |
 | Other foreign income/assets | Foreign account/broker/trust statements, ownership/beneficial-interest details, opening/closing dates, peak values, income and tax withheld |
 | FTC/Form 67 | Gross foreign income and pay dates, foreign tax withheld/paid with proof, relevant treaty/foreign tax certificate, ITR's Indian tax attributable computation, filed Form 67 for prior year if any |
 | Donations/deductions | Receipts and eligibility details, recipient identifiers only if needed for official form, payment proof |
 | Notice / demand / correction | Full notice/intimation with DIN redacted in working papers, demand calculation, return and Form 67 filed for that AY, response deadline |
 | Loss carry-forward | Prior ITRs, schedules and processing intimations establishing loss and timely filing |
 | Tax regime election | Prior-year election/withdrawal and current-year business-income status, where relevant |
-| Foreign asset correction across years | Filed returns and Schedule FA for each year in scope; broker/account statements covering each prescribed FA period; acquisition, vesting, purchase, sale and corporate-action records from the earliest lot still relevant; prior Form 67, dividend/tax statements and tax returns for the corresponding FYs |
+| Foreign asset correction across years | Filed returns and Schedule FA for each year in scope; broker/account statements covering each prescribed FA period; acquisition, vesting, purchase, sale and corporate-action records from the earliest lot still relevant; original lot confirmations where a later aggregate total cannot establish individual dates/values; year-end cash and pending-transaction evidence to reconcile custodial accounts to securities; prior Form 67, dividend/tax statements and tax returns for the corresponding FYs |
 
 ## Intake reply template
 

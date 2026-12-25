@@ -27,8 +27,9 @@ The schedule names/fields below are a planning map, not a substitute for the exa
 - Deduction/loss schedules → Part B-TI and taxable income.
 - TDS/TCS/advance tax/challans → tax-credit schedules → Part B-TTI.
 - Foreign income in its head schedule → FSI → TR/relief → Form 67 where FTC is claimed.
-- Schedule FA values must be supported independently; don't add FA assets as current income a second time.
+- Schedule FA values must be supported independently; don't add FA assets as current income a second time. Classify genuine bank accounts, custodial accounts and underlying securities using the current AY tables without duplicating an account. Reconcile A2 whole-account balances (including cash/other assets) to A3 security/lot values with a documented bridge; do not expect direct equality.
 - Part B-TTI's balance payable/refund must equal total tax and interest less eligible credits and payments.
+- Cross-foot detailed tax and interest fields to their computed totals under the current form; investigate stale zeros or conflicting totals even when the final balance is zero.
 
 ## Required coverage matrix before verifier handoff
 

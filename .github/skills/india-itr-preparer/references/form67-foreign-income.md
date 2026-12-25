@@ -23,7 +23,7 @@ Also check any declarations about foreign-tax refunds/credits and taxes under di
 
 | Field | Evidence / control |
 |---|---|
-| AY and filing date | Correct AY for the income included in the return; verify current Rule 128 timing, including amended/updated return case |
+| AY and filing date | Correct AY for the income included in the return; verify current Rule 128 timing, including amended/updated return case; retain the portal-filed copy/acknowledgment, since ITR data alone does not prove Form 67 filing |
 | Country and source | Broker/employer/bank document and source-country designation |
 | Income head and amount | Gross income translated under applicable rule; agrees to the return head and FSI |
 | Foreign tax paid/withheld | Payment-level certificate/statement; distinguish actual tax from fees or refundable withholding |
@@ -45,7 +45,7 @@ For each account/asset, preserve a ledger with:
 - Source document, valuation date/market quote, currency conversion date/rate and calculation.
 - Carry-forward/sale treatment from prior years.
 
-Do not substitute account balance for asset value or vice versa. A custodial account and underlying shares can have distinct form lines; follow the official form instructions and avoid double counting in income/tax calculations.
+Do not substitute account balance for asset value or vice versa. A custodial account and underlying shares can have distinct form lines; follow the official form instructions and avoid double counting in income/tax calculations. Reconcile A2 whole-account value (including cash/other assets) to A3 securities/lots with a source-based bridge; do not expect direct equality. Keep original evidence for each lot's date, units and initial value—an aggregate balance or cost basis alone cannot validate a lot-by-lot allocation.
 
 ## Do not assume
 
