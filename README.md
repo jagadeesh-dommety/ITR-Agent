@@ -15,6 +15,22 @@ The foreign-equity skill deliberately excludes any case-history file. Keep each 
 
 The folder layout follows Copilot CLI conventions. To use the kit in a project, place its `.github/agents` and `.github/skills` directories in the project root's `.github/` directory, then start Copilot CLI from that project. Alternatively, start Copilot CLI from this kit directory.
 
+### Start the research agent
+
+From the kit's root directory, start a session with the agent:
+
+```sh
+copilot --agent india-itr-research
+```
+
+In an existing Copilot CLI session started from the kit (or a project containing its `.github/agents` and `.github/skills`), switch to it with:
+
+```text
+/agent india-itr-research
+```
+
+Use `/agent` to list the available agents.
+
 ## Important
 
 Tax law, forms, utilities, rates, thresholds, deadlines and portal workflows change. Verify the exact assessment year's official Act, Rules, notified forms, instructions and utility before relying on any example or procedural note. This kit is research assistance, not tax or legal advice, and it does not file returns, submit forms, make payments, or respond to notices.
