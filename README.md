@@ -6,6 +6,7 @@ This kit contains reusable preparation, foreign-equity research, and independent
 
 - `.github/agents/india-itr-research.agent.md` — general research and preparation agent.
 - `.github/skills/india-itr-preparer/` — source-first return preparation and reusable helper scripts.
+- `.github/skills/india-itr-preparer/references/form67-itr-u-end-to-end-runbook.md` — detailed Form 67 and ITR-U steps, private workpaper schemas and validation gates.
 - `.github/skills/india-itr-verifier/` — independent review checklist.
 - `.github/skills/india-foreign-equity-itr/` — generic foreign shares, Schedule FA, FTC and Form 67 research workflow.
 

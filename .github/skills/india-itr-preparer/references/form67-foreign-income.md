@@ -2,6 +2,8 @@
 
 Use this whenever an Indian return includes foreign income, foreign tax credit, or foreign financial assets. All legal rules, treaty language, schedules, rates and deadlines must be verified for the exact AY and taxpayer status.
 
+For the complete payment-to-Form 67 and ITR-U workflow, private workpaper file list, CSV templates and validation gates, see `form67-itr-u-end-to-end-runbook.md`.
+
 ## Period and classification
 
 - Income schedules and foreign tax credit normally follow the relevant financial year. Schedule FA's prescribed reporting period may instead be the calendar year. Read the selected AY's instructions and use the exact period stated there.

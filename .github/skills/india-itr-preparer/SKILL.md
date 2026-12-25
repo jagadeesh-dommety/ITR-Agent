@@ -54,7 +54,7 @@ Determine the filing route separately:
 
 Verify every deadline and restriction against current official sources for that AY. Never reuse a previous year's date without checking.
 
-If considering an updated return (ITR-U), read `references/updated-return-itr-u.md` before recommending or preparing it.
+If considering an updated return (ITR-U), read `references/updated-return-itr-u.md` before recommending or preparing it. For the complete Form 67-to-ITR-U sequence, file artifacts, CSV templates and validation gates, also read `references/form67-itr-u-end-to-end-runbook.md`.
 
 ## 4. Prepare only applicable schedules
 
@@ -120,3 +120,4 @@ Never call a return filed until it is submitted and verified by evidence (acknow
 - `references/script-runbook.md` — applicable helper scripts, exact input formats, execution and limitations.
 - `references/reusable-lessons.md` — generic lessons distilled from earlier ITR review work.
 - `references/updated-return-itr-u.md` — ITR-U eligibility, restrictions, evidence and independent checks.
+- `references/form67-itr-u-end-to-end-runbook.md` — end-to-end Form 67/ITR-U operations, workpapers and validation.

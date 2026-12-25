@@ -2,6 +2,8 @@
 
 This is a screening workflow, not a legal opinion. The statute, section numbering, window, additional-tax rate, form, restrictions and portal behavior can change. Verify the applicable Act/Rules, AY instructions and current utility before concluding an ITR-U is available.
 
+For the detailed old-to-new bridge, Form 67 coordination, private file set, CSV templates and staged validations, see `form67-itr-u-end-to-end-runbook.md`.
+
 ## 1. Establish the exact correction
 
 Record:

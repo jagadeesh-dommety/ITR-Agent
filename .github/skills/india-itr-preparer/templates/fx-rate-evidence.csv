@@ -1,0 +1,1 @@
+payment_id,amount_type,currency,conversion_rule,rate_date,rate,rate_source,source_document_ref,unrounded_inr,rounded_inr,review_status,notes
